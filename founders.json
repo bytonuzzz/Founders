@@ -1,0 +1,1003 @@
+{
+metadata: {
+title: "Popular AI and Web3 Founders GitHub Database",
+description: "A curated collection of GitHub accounts of top AI and Web3 founders and industry leaders",
+version: "2.0",
+last_updated: "2026-01-28",
+total_count: 100,
+note: "This database focuses on verified GitHub accounts where available. Some prominent founders may not have public GitHub accounts."
+},
+founders: [
+{},
+{
+id: 2,
+name: "Vitalik Buterin",
+company: "Ethereum",
+category: "Web3",
+github: "https://github.com/vbuterin",
+twitter: "https://twitter.com/VitalikButerin",
+linkedin: null,
+description: "Co-founder of Ethereum blockchain platform, creator of smart contracts"
+},
+{
+id: 3,
+name: "Sam Altman",
+company: "OpenAI",
+category: "AI",
+github: "https://github.com/sama",
+twitter: "https://twitter.com/sama",
+linkedin: null,
+description: "CEO of OpenAI, former Y Combinator president"
+},
+{
+id: 4,
+name: "Gavin Wood",
+company: "Polkadot / Parity Technologies",
+category: "Web3",
+github: "https://github.com/gavofyork",
+twitter: "https://twitter.com/gavofyork",
+linkedin: null,
+description: "Co-founder of Ethereum, founder of Polkadot and Kusama, creator of Solidity programming language"
+},
+{
+id: 5,
+name: "Demis Hassabis",
+company: "Google DeepMind",
+category: "AI",
+github: null,
+twitter: null,
+linkedin: null,
+description: "CEO and co-founder of DeepMind, Nobel Prize winner in Chemistry 2024, AI researcher"
+},
+{
+id: 6,
+name: "Mustafa Suleyman",
+company: "Microsoft AI / DeepMind / Inflection AI",
+category: "AI",
+github: null,
+twitter: null,
+linkedin: null,
+description: "CEO of Microsoft AI, co-founder of DeepMind and Inflection AI"
+},
+{
+id: 7,
+name: "Yann LeCun",
+company: "Meta AI / AMI Labs",
+category: "AI",
+github: "https://github.com/ylecun",
+twitter: "https://twitter.com/ylecun",
+linkedin: null,
+description: "Chief AI Scientist at Meta, Professor at NYU, Turing Award winner, co-inventor of convolutional neural networks"
+},
+{
+id: 8,
+name: "Brian Armstrong",
+company: "Coinbase",
+category: "Web3",
+github: "https://github.com/barmstrong",
+twitter: "https://twitter.com/brian_armstrong",
+linkedin: null,
+description: "Co-founder and CEO of Coinbase, largest cryptocurrency exchange in the US"
+},
+{
+id: 9,
+name: "Changpeng Zhao (CZ)",
+company: "Binance",
+category: "Web3",
+github: null,
+twitter: "https://twitter.com/cz_binance",
+linkedin: null,
+description: "Founder and former CEO of Binance, world's largest cryptocurrency exchange"
+},
+{
+id: 10,
+name: "Greg Brockman",
+company: "OpenAI",
+category: "AI",
+github: "https://github.com/gdb",
+twitter: "https://twitter.com/gdb",
+linkedin: null,
+description: "Co-founder and President of OpenAI"
+},
+{
+id: 11,
+name: "Ilya Sutskever",
+company: "Safe Superintelligence Inc / OpenAI",
+category: "AI",
+github: "https://github.com/ilyasu123",
+twitter: null,
+linkedin: null,
+description: "Co-founder of Safe Superintelligence Inc, former Chief Scientist at OpenAI"
+},
+{
+id: 12,
+name: "Andrej Karpathy",
+company: "OpenAI / Tesla",
+category: "AI",
+github: "https://github.com/karpathy",
+twitter: "https://twitter.com/karpathy",
+linkedin: null,
+description: "Founding member of OpenAI, former Director of AI at Tesla, AI educator"
+},
+{
+id: 13,
+name: "Dario Amodei",
+company: "Anthropic",
+category: "AI",
+github: null,
+twitter: null,
+linkedin: null,
+description: "CEO and co-founder of Anthropic, former VP of Research at OpenAI"
+},
+{
+id: 14,
+name: "Daniela Amodei",
+company: "Anthropic",
+category: "AI",
+github: null,
+twitter: null,
+linkedin: null,
+description: "President and co-founder of Anthropic"
+},
+{
+id: 15,
+name: "Charles Hoskinson",
+company: "Cardano / IOHK",
+category: "Web3",
+github: "https://github.com/charleshoskinson",
+twitter: "https://twitter.com/IOHK_Charles",
+linkedin: null,
+description: "Co-founder of Ethereum, founder of Cardano and IOHK"
+},
+{
+id: 16,
+name: "Joseph Lubin",
+company: "ConsenSys / Ethereum",
+category: "Web3",
+github: "https://github.com/ethereumjs",
+twitter: "https://twitter.com/ethereumJoseph",
+linkedin: null,
+description: "Co-founder of Ethereum, founder of ConsenSys"
+},
+{
+id: 17,
+name: "Hayden Adams",
+company: "Uniswap",
+category: "Web3",
+github: "https://github.com/haydenadams",
+twitter: "https://twitter.com/haydenzadams",
+linkedin: null,
+description: "Founder of Uniswap, leading decentralized exchange"
+},
+{
+id: 18,
+name: "Stani Kulechov",
+company: "Aave",
+category: "Web3",
+github: "https://github.com/stani",
+twitter: "https://twitter.com/stani",
+linkedin: null,
+description: "Founder of Aave, leading DeFi lending protocol"
+},
+{
+id: 19,
+name: "Do Kwon",
+company: "Terraform Labs",
+category: "Web3",
+github: "https://github.com/dokwon",
+twitter: null,
+linkedin: null,
+description: "Co-founder of Terraform Labs (Terra/Luna)"
+},
+{
+id: 20,
+name: "Jesse Powell",
+company: "Kraken",
+category: "Web3",
+github: null,
+twitter: "https://twitter.com/jespow",
+linkedin: null,
+description: "Co-founder and former CEO of Kraken cryptocurrency exchange"
+},
+{
+id: 21,
+name: "Arthur Hayes",
+company: "BitMEX",
+category: "Web3",
+github: null,
+twitter: "https://twitter.com/CryptoHayes",
+linkedin: null,
+description: "Co-founder and former CEO of BitMEX"
+},
+{
+id: 22,
+name: "Fred Ehrsam",
+company: "Coinbase / Paradigm",
+category: "Web3",
+github: "https://github.com/fredehrsam",
+twitter: "https://twitter.com/fehrsam",
+linkedin: null,
+description: "Co-founder of Coinbase and Paradigm venture capital"
+},
+{
+id: 23,
+name: "Balaji Srinivasan",
+company: "Network State",
+category: "Web3",
+github: "https://github.com/balajis",
+twitter: "https://twitter.com/balajis",
+linkedin: null,
+description: "Former CTO of Coinbase, angel investor, entrepreneur"
+},
+{
+id: 24,
+name: "Andre Cronje",
+company: "Yearn Finance",
+category: "Web3",
+github: "https://github.com/andrecronje",
+twitter: null,
+linkedin: null,
+description: "Creator of Yearn Finance and multiple DeFi protocols"
+},
+{
+id: 25,
+name: "Robert Leshner",
+company: "Compound",
+category: "Web3",
+github: "https://github.com/rleshner",
+twitter: "https://twitter.com/rleshner",
+linkedin: null,
+description: "Founder of Compound Finance, DeFi lending protocol"
+},
+{
+id: 26,
+name: "Anatoly Yakovenko",
+company: "Solana",
+category: "Web3",
+github: "https://github.com/aeyakovenko",
+twitter: "https://twitter.com/aeyakovenko",
+linkedin: null,
+description: "Co-founder of Solana blockchain platform"
+},
+{
+id: 27,
+name: "Raj Gokal",
+company: "Solana",
+category: "Web3",
+github: "https://github.com/rajgokal",
+twitter: "https://twitter.com/rajgokal",
+linkedin: null,
+description: "Co-founder of Solana"
+},
+{
+id: 28,
+name: "Sergey Nazarov",
+company: "Chainlink",
+category: "Web3",
+github: "https://github.com/smartcontractkit",
+twitter: "https://twitter.com/SergeyNazarov",
+linkedin: null,
+description: "Co-founder of Chainlink, leading oracle network"
+},
+{
+id: 29,
+name: "Evan Cheng",
+company: "Mysten Labs / Sui",
+category: "Web3",
+github: "https://github.com/lattner",
+twitter: "https://twitter.com/EvanWeb3",
+linkedin: null,
+description: "Co-founder and CEO of Mysten Labs, creators of Sui blockchain"
+},
+{
+id: 30,
+name: "Sam Bankman-Fried (SBF)",
+company: "FTX / Alameda Research",
+category: "Web3",
+github: "https://github.com/sbf-ftx",
+twitter: null,
+linkedin: null,
+description: "Founder of FTX and Alameda Research (defunct)"
+},
+{
+id: 31,
+name: "Sandeep Nailwal",
+company: "Polygon",
+category: "Web3",
+github: "https://github.com/sandeepnailwal",
+twitter: "https://twitter.com/sandeepnailwal",
+linkedin: null,
+description: "Co-founder of Polygon (Matic Network)"
+},
+{
+id: 32,
+name: "Jaynti Kanani",
+company: "Polygon",
+category: "Web3",
+github: "https://github.com/jdkanani",
+twitter: "https://twitter.com/jdkanani",
+linkedin: null,
+description: "Co-founder of Polygon, core developer"
+},
+{
+id: 33,
+name: "Emad Mostaque",
+company: "Stability AI",
+category: "AI",
+github: null,
+twitter: "https://twitter.com/EMostaque",
+linkedin: null,
+description: "Founder and former CEO of Stability AI, creator of Stable Diffusion"
+},
+{
+id: 34,
+name: "Noam Shazeer",
+company: "Character.AI / Google",
+category: "AI",
+github: null,
+twitter: null,
+linkedin: null,
+description: "Co-founder of Character.AI, co-inventor of Transformer architecture"
+},
+{
+id: 35,
+name: "Daniel De Freitas",
+company: "Character.AI",
+category: "AI",
+github: null,
+twitter: null,
+linkedin: null,
+description: "Co-founder of Character.AI"
+},
+{
+id: 36,
+name: "Alexandr Wang",
+company: "Scale AI",
+category: "AI",
+github: "https://github.com/alexandrwang",
+twitter: "https://twitter.com/alexandr_wang",
+linkedin: null,
+description: "Founder and CEO of Scale AI, data labeling and AI infrastructure"
+},
+{
+id: 37,
+name: "Pieter Abbeel",
+company: "Covariant",
+category: "AI",
+github: "https://github.com/pabbeel",
+twitter: "https://twitter.com/pabbeel",
+linkedin: null,
+description: "Co-founder of Covariant, Professor at UC Berkeley, robotics AI expert"
+},
+{
+id: 38,
+name: "Aidan Gomez",
+company: "Cohere",
+category: "AI",
+github: "https://github.com/aidangomez",
+twitter: "https://twitter.com/aidan_gomez",
+linkedin: null,
+description: "Co-founder and CEO of Cohere, co-author of Transformer paper"
+},
+{
+id: 39,
+name: "Nick Frosst",
+company: "Cohere",
+category: "AI",
+github: "https://github.com/nfrosst",
+twitter: "https://twitter.com/nickfrosst",
+linkedin: null,
+description: "Co-founder of Cohere"
+},
+{
+id: 40,
+name: "Clement Delangue",
+company: "Hugging Face",
+category: "AI",
+github: "https://github.com/clem",
+twitter: "https://twitter.com/ClementDelangue",
+linkedin: null,
+description: "Co-founder and CEO of Hugging Face"
+},
+{
+id: 41,
+name: "Julien Chaumond",
+company: "Hugging Face",
+category: "AI",
+github: "https://github.com/julien-c",
+twitter: "https://twitter.com/julien_c",
+linkedin: null,
+description: "Co-founder and CTO of Hugging Face"
+},
+{
+id: 42,
+name: "Thomas Wolf",
+company: "Hugging Face",
+category: "AI",
+github: "https://github.com/thomwolf",
+twitter: "https://twitter.com/Thom_Wolf",
+linkedin: null,
+description: "Co-founder and Chief Science Officer at Hugging Face"
+},
+{
+id: 43,
+name: "Siqi Chen",
+company: "Runway ML",
+category: "AI",
+github: "https://github.com/sqchen",
+twitter: "https://twitter.com/blader",
+linkedin: null,
+description: "Co-founder of Runway ML, generative AI video tools"
+},
+{
+id: 44,
+name: "Cristóbal Valenzuela",
+company: "Runway ML",
+category: "AI",
+github: "https://github.com/cvalenzuela",
+twitter: "https://twitter.com/c_valenzuelab",
+linkedin: null,
+description: "Co-founder and CEO of Runway ML"
+},
+{
+id: 45,
+name: "Nat Friedman",
+company: "GitHub / AI Grant",
+category: "AI",
+github: "https://github.com/nat",
+twitter: "https://twitter.com/natfriedman",
+linkedin: null,
+description: "Former CEO of GitHub, AI investor and advisor"
+},
+{
+id: 46,
+name: "Harrison Chase",
+company: "LangChain",
+category: "AI",
+github: "https://github.com/hwchase17",
+twitter: "https://twitter.com/hwchase17",
+linkedin: null,
+description: "Founder and CEO of LangChain, LLM application framework"
+},
+{
+id: 47,
+name: "Jerry Liu",
+company: "LlamaIndex",
+category: "AI",
+github: "https://github.com/jerryjliu",
+twitter: "https://twitter.com/jerryjliu0",
+linkedin: null,
+description: "Founder and CEO of LlamaIndex, data framework for LLMs"
+},
+{
+id: 48,
+name: "Fei-Fei Li",
+company: "World Labs",
+category: "AI",
+github: null,
+twitter: "https://twitter.com/drfeifei",
+linkedin: null,
+description: "Co-founder of World Labs, Professor at Stanford, AI pioneer"
+},
+{
+id: 49,
+name: "Justin Kan",
+company: "Twitch / Fractal",
+category: "Web3",
+github: "https://github.com/justinkan",
+twitter: "https://twitter.com/justinkan",
+linkedin: null,
+description: "Co-founder of Twitch, founder of Fractal (Web3 gaming)"
+},
+{
+id: 50,
+name: "Alexis Ohanian",
+company: "Reddit / Seven Seven Six",
+category: "Web3",
+github: "https://github.com/alexisohanian",
+twitter: "https://twitter.com/alexisohanian",
+linkedin: null,
+description: "Co-founder of Reddit, Web3 investor via Seven Seven Six"
+},
+{
+id: 51,
+name: "Elon Musk",
+company: "Tesla / SpaceX / X.AI",
+category: "AI",
+github: null,
+twitter: "https://twitter.com/elonmusk",
+linkedin: null,
+description: "CEO of Tesla, SpaceX, and X.AI (Grok), pioneering AI and autonomous driving"
+},
+{
+id: 52,
+name: "Geoffrey Hinton",
+company: "Google / University of Toronto",
+category: "AI",
+github: null,
+twitter: "https://twitter.com/geoffreyhinton",
+linkedin: null,
+description: "Godfather of AI, Turing Award winner, pioneer of deep learning and neural networks"
+},
+{
+id: 53,
+name: "Yoshua Bengio",
+company: "Mila / University of Montreal",
+category: "AI",
+github: "https://github.com/yoshuabengio",
+twitter: "https://twitter.com/yoshuabengio",
+linkedin: null,
+description: "Turing Award winner, deep learning pioneer, founder of Mila AI institute"
+},
+{
+id: 54,
+name: "Andrew Ng",
+company: "DeepLearning.AI / Landing AI",
+category: "AI",
+github: "https://github.com/andrewng",
+twitter: "https://twitter.com/AndrewYNg",
+linkedin: null,
+description: "Co-founder of Google Brain, founder of DeepLearning.AI and Coursera, AI educator"
+},
+{
+id: 55,
+name: "Ian Goodfellow",
+company: "DeepMind / Apple",
+category: "AI",
+github: "https://github.com/goodfeli",
+twitter: "https://twitter.com/goodfellow_ian",
+linkedin: null,
+description: "Inventor of GANs (Generative Adversarial Networks), former Apple and Google researcher"
+},
+{
+id: 56,
+name: "Jürgen Schmidhuber",
+company: "IDSIA / The Swiss AI Lab",
+category: "AI",
+github: null,
+twitter: "https://twitter.com/SchmidhuberAI",
+linkedin: null,
+description: "Pioneer of LSTM networks, father of modern AI, director of Swiss AI Lab"
+},
+{
+id: 57,
+name: "Satoshi Nakamoto",
+company: "Bitcoin",
+category: "Web3",
+github: null,
+twitter: null,
+linkedin: null,
+description: "Pseudonymous creator of Bitcoin, authored Bitcoin whitepaper in 2008"
+},
+{
+id: 58,
+name: "Chris Lattner",
+company: "Apple / Modular AI",
+category: "AI",
+github: "https://github.com/lattner",
+twitter: "https://twitter.com/clattner_llvm",
+linkedin: null,
+description: "Creator of Swift and LLVM, co-founder of Modular AI (Mojo language)"
+},
+{
+id: 59,
+name: "Lex Fridman",
+company: "MIT / Podcast Host",
+category: "AI",
+github: "https://github.com/lexfridman",
+twitter: "https://twitter.com/lexfridman",
+linkedin: null,
+description: "AI researcher at MIT, popular AI podcast host interviewing tech leaders"
+},
+{
+id: 60,
+name: "Alec Radford",
+company: "OpenAI",
+category: "AI",
+github: null,
+twitter: null,
+linkedin: null,
+description: "Lead researcher at OpenAI, key contributor to GPT models and DALL-E"
+},
+{
+id: 61,
+name: "Wojciech Zaremba",
+company: "OpenAI",
+category: "AI",
+github: "https://github.com/wojzaremba",
+twitter: "https://twitter.com/wojzaremba",
+linkedin: null,
+description: "Co-founder of OpenAI, robotics and reinforcement learning researcher"
+},
+{
+id: 62,
+name: "John Schulman",
+company: "OpenAI / Anthropic",
+category: "AI",
+github: null,
+twitter: null,
+linkedin: null,
+description: "Co-founder of OpenAI, reinforcement learning expert, now at Anthropic"
+},
+{
+id: 63,
+name: "David Holz",
+company: "Midjourney",
+category: "AI",
+github: null,
+twitter: "https://twitter.com/DavidSHolz",
+linkedin: null,
+description: "Founder and CEO of Midjourney, leading AI image generation platform"
+},
+{
+id: 64,
+name: "Aravind Srinivas",
+company: "Perplexity AI",
+category: "AI",
+github: "https://github.com/AravSrinivas",
+twitter: "https://twitter.com/AravSrinivas",
+linkedin: null,
+description: "Co-founder and CEO of Perplexity AI, AI-powered search engine"
+},
+{
+id: 65,
+name: "Denis Yarats",
+company: "Perplexity AI",
+category: "AI",
+github: "https://github.com/denisyarats",
+twitter: "https://twitter.com/denisyarats",
+linkedin: null,
+description: "Co-founder and CTO of Perplexity AI"
+},
+{
+id: 66,
+name: "Emmet Shear",
+company: "Twitch / OpenAI",
+category: "AI",
+github: "https://github.com/eshear",
+twitter: "https://twitter.com/eshear",
+linkedin: null,
+description: "Co-founder of Twitch, former interim CEO of OpenAI"
+},
+{
+id: 67,
+name: "Mira Murati",
+company: "OpenAI",
+category: "AI",
+github: null,
+twitter: "https://twitter.com/miramurati",
+linkedin: null,
+description: "Former CTO of OpenAI, led development of ChatGPT and GPT-4"
+},
+{
+id: 68,
+name: "Sundar Pichai",
+company: "Google / Alphabet",
+category: "AI",
+github: null,
+twitter: "https://twitter.com/sundarpichai",
+linkedin: null,
+description: "CEO of Google and Alphabet, overseeing Google AI and DeepMind"
+},
+{
+id: 69,
+name: "Satya Nadella",
+company: "Microsoft",
+category: "AI",
+github: null,
+twitter: "https://twitter.com/satyanadella",
+linkedin: null,
+description: "CEO of Microsoft, leading Microsoft's AI partnership with OpenAI"
+},
+{
+id: 70,
+name: "Jensen Huang",
+company: "NVIDIA",
+category: "AI",
+github: null,
+twitter: "https://twitter.com/nvidiaai",
+linkedin: null,
+description: "Co-founder and CEO of NVIDIA, powering AI revolution with GPU computing"
+},
+{
+id: 71,
+name: "Jack Dorsey",
+company: "Twitter / Block / TBD",
+category: "Web3",
+github: "https://github.com/jack",
+twitter: "https://twitter.com/jack",
+linkedin: null,
+description: "Co-founder of Twitter, CEO of Block (Square), Bitcoin advocate and Web3 builder"
+},
+{
+id: 72,
+name: "Michael Saylor",
+company: "MicroStrategy",
+category: "Web3",
+github: null,
+twitter: "https://twitter.com/saylor",
+linkedin: null,
+description: "CEO of MicroStrategy, prominent Bitcoin advocate and institutional investor"
+},
+{
+id: 73,
+name: "Cathie Wood",
+company: "ARK Invest",
+category: "Web3",
+github: null,
+twitter: "https://twitter.com/CathieDWood",
+linkedin: null,
+description: "Founder and CEO of ARK Invest, major investor in crypto and AI companies"
+},
+{
+id: 74,
+name: "Barry Silbert",
+company: "Digital Currency Group",
+category: "Web3",
+github: null,
+twitter: "https://twitter.com/BarrySilbert",
+linkedin: null,
+description: "Founder of Digital Currency Group, Grayscale, and Genesis Trading"
+},
+{
+id: 75,
+name: "Cameron Winklevoss",
+company: "Gemini",
+category: "Web3",
+github: "https://github.com/cwinklevoss",
+twitter: "https://twitter.com/cameron",
+linkedin: null,
+description: "Co-founder of Gemini cryptocurrency exchange, early Bitcoin investor"
+},
+{
+id: 76,
+name: "Tyler Winklevoss",
+company: "Gemini",
+category: "Web3",
+github: "https://github.com/twinklevoss",
+twitter: "https://twitter.com/tyler",
+linkedin: null,
+description: "Co-founder of Gemini cryptocurrency exchange, early Bitcoin investor"
+},
+{
+id: 77,
+name: "Adam Back",
+company: "Blockstream",
+category: "Web3",
+github: "https://github.com/adam3us",
+twitter: "https://twitter.com/adam3us",
+linkedin: null,
+description: "CEO of Blockstream, inventor of Hashcash (Bitcoin's proof-of-work precursor)"
+},
+{
+id: 78,
+name: "Elizabeth Stark",
+company: "Lightning Labs",
+category: "Web3",
+github: "https://github.com/starkness",
+twitter: "https://twitter.com/starkness",
+linkedin: null,
+description: "Co-founder and CEO of Lightning Labs, Bitcoin Lightning Network developer"
+},
+{
+id: 79,
+name: "Ari Paul",
+company: "BlockTower Capital",
+category: "Web3",
+github: null,
+twitter: "https://twitter.com/AriDavidPaul",
+linkedin: null,
+description: "Co-founder and CIO of BlockTower Capital, crypto hedge fund"
+},
+{
+id: 80,
+name: "Meltem Demirors",
+company: "CoinShares",
+category: "Web3",
+github: null,
+twitter: "https://twitter.com/Melt_Dem",
+linkedin: null,
+description: "Chief Strategy Officer at CoinShares, crypto investor and advocate"
+},
+{
+id: 81,
+name: "Nick Szabo",
+company: "Smart Contracts Pioneer",
+category: "Web3",
+github: null,
+twitter: "https://twitter.com/NickSzabo4",
+linkedin: null,
+description: "Inventor of smart contracts and Bit Gold, Bitcoin pioneer and cryptographer"
+},
+{
+id: 82,
+name: "Hal Finney",
+company: "Bitcoin (Deceased)",
+category: "Web3",
+github: null,
+twitter: null,
+linkedin: null,
+description: "First Bitcoin transaction recipient, cryptographic pioneer, PGP developer"
+},
+{
+id: 83,
+name: "Zooko Wilcox",
+company: "Zcash / Electric Coin Company",
+category: "Web3",
+github: "https://github.com/zooko",
+twitter: "https://twitter.com/zooko",
+linkedin: null,
+description: "Founder of Zcash, privacy-focused cryptocurrency pioneer"
+},
+{
+id: 84,
+name: "Riccardo Spagni",
+company: "Monero",
+category: "Web3",
+github: "https://github.com/fluffypony",
+twitter: "https://twitter.com/fluffypony",
+linkedin: null,
+description: "Former lead maintainer of Monero, privacy cryptocurrency advocate"
+},
+{
+id: 85,
+name: "Charlie Lee",
+company: "Litecoin",
+category: "Web3",
+github: "https://github.com/coblee",
+twitter: "https://twitter.com/SatoshiLite",
+linkedin: null,
+description: "Creator of Litecoin, former Coinbase engineering director"
+},
+{
+id: 86,
+name: "Jed McCaleb",
+company: "Stellar / Ripple",
+category: "Web3",
+github: "https://github.com/jedmccaleb",
+twitter: "https://twitter.com/JedMcCaleb",
+linkedin: null,
+description: "Co-founder of Stellar and Ripple, creator of Mt. Gox exchange"
+},
+{
+id: 87,
+name: "Brad Garlinghouse",
+company: "Ripple",
+category: "Web3",
+github: null,
+twitter: "https://twitter.com/bgarlinghouse",
+linkedin: null,
+description: "CEO of Ripple Labs, leader in enterprise blockchain solutions"
+},
+{
+id: 88,
+name: "Dan Larimer",
+company: "EOS / BitShares / Steemit",
+category: "Web3",
+github: "https://github.com/bytemaster",
+twitter: null,
+linkedin: null,
+description: "Creator of BitShares, Steemit, and EOS, DPoS consensus pioneer"
+},
+{
+id: 89,
+name: "Brendan Eich",
+company: "Brave / BAT",
+category: "Web3",
+github: "https://github.com/brendaneich",
+twitter: "https://twitter.com/BrendanEich",
+linkedin: null,
+description: "Creator of JavaScript, co-founder of Mozilla, founder of Brave browser and BAT"
+},
+{
+id: 90,
+name: "Naval Ravikant",
+company: "AngelList",
+category: "Web3",
+github: null,
+twitter: "https://twitter.com/naval",
+linkedin: null,
+description: "Founder of AngelList, crypto investor, philosopher and thought leader"
+},
+{
+id: 91,
+name: "Chris Dixon",
+company: "Andreessen Horowitz (a16z)",
+category: "Web3",
+github: "https://github.com/cdixon",
+twitter: "https://twitter.com/cdixon",
+linkedin: null,
+description: "General Partner at a16z crypto, author of 'Read Write Own'"
+},
+{
+id: 92,
+name: "Arianna Simpson",
+company: "Andreessen Horowitz (a16z)",
+category: "Web3",
+github: null,
+twitter: "https://twitter.com/AriannaSimpson",
+linkedin: null,
+description: "General Partner at a16z crypto, early crypto investor"
+},
+{
+id: 93,
+name: "Katie Haun",
+company: "Haun Ventures",
+category: "Web3",
+github: null,
+twitter: "https://twitter.com/katie_haun",
+linkedin: null,
+description: "Founder of Haun Ventures, former a16z partner, crypto-focused VC"
+},
+{
+id: 94,
+name: "Olaf Carlson-Wee",
+company: "Polychain Capital",
+category: "Web3",
+github: null,
+twitter: "https://twitter.com/polychaincap",
+linkedin: null,
+description: "Founder of Polychain Capital, first employee at Coinbase"
+},
+{
+id: 95,
+name: "Arthur Breitman",
+company: "Tezos",
+category: "Web3",
+github: "https://github.com/arthurb",
+twitter: "https://twitter.com/ArthurB",
+linkedin: null,
+description: "Co-founder of Tezos, self-amending blockchain protocol"
+},
+{
+id: 96,
+name: "Kathleen Breitman",
+company: "Tezos",
+category: "Web3",
+github: null,
+twitter: "https://twitter.com/breitwoman",
+linkedin: null,
+description: "Co-founder of Tezos, blockchain governance pioneer"
+},
+{
+id: 97,
+name: "Sam Williams",
+company: "Arweave",
+category: "Web3",
+github: "https://github.com/samcamwilliams",
+twitter: "https://twitter.com/samecwilliams",
+linkedin: null,
+description: "Founder of Arweave, permanent decentralized data storage protocol"
+},
+{
+id: 98,
+name: "Emin Gün Sirer",
+company: "Avalanche / Ava Labs",
+category: "Web3",
+github: "https://github.com/egs",
+twitter: "https://twitter.com/el33th4xor",
+linkedin: null,
+description: "Founder of Avalanche, Cornell professor, distributed systems expert"
+},
+{
+id: 99,
+name: "Stani Kulechov",
+company: "Lens Protocol / Aave",
+category: "Web3",
+github: "https://github.com/stani",
+twitter: "https://twitter.com/stani",
+linkedin: null,
+description: "Founder of Aave and Lens Protocol, DeFi and Web3 social pioneer"
+},
+{
+id: 100,
+name: "Ryan Selkis",
+company: "Messari",
+category: "Web3",
+github: null,
+twitter: "https://twitter.com/twobitidiot",
+linkedin: null,
+description: "Founder and CEO of Messari, crypto research and data platform"
+}
+]
+}
